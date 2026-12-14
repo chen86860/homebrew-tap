@@ -1,6 +1,6 @@
 cask "easy-complete" do
-  version "2.11.0"
-  sha256 "fce021fdb845cb81c34b09489222c37cf2c752a3becf35e78534e4194af40a91"
+  version "2.12.0"
+  sha256 "cef25cc6d59fa2a7102f12feb6420995c47d26342353be8b9834f8f3638ea9b0"
 
   url "https://github.com/chen86860/easy-complete/releases/download/v#{version}/Easy-Complete-#{version}-arm64.dmg"
   name "Easy Complete"
